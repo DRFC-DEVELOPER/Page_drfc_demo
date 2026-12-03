@@ -19,7 +19,7 @@
       { texto: "Proyectos", url: "paginas/proyectos.html" },
       { texto: "Servicios", url: "paginas/servicios.html" },
       { texto: "Acerca de nosotros", url: "paginas/acerca_nosotros.html" },
-      { texto: "Bolsa de Trabajo", url: "mailto:contacto@drfc.com.mx?subject=Bolsa%20de%20trabajo" },
+      { texto: "Bolsa de Trabajo", url: "https://wa.me/527775046705" },
       { texto: "Contacto", url: "paginas/contacto.html" }
     ],
     linkedinUrl: "https://linkedin.com/company/drfc-ingeniería",
@@ -191,7 +191,7 @@
           <span>${anio} © Todos los derechos reservados.</span>
         </div>
         <nav class="copyright-links" aria-label="Privacidad y cookies">
-          <a href="${ruta("paginas/aviso_privacidad.html")}">Aviso de Privacidad</a>
+          <a href="${ruta("aviso-privacidad.html")}">Aviso de Privacidad</a>
           <button class="privacy-preferences-open" type="button">Preferencias de cookies</button>
         </nav>
       </div>

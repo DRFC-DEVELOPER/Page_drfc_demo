@@ -11,7 +11,7 @@ RUN npm run build:css
 FROM nginx:stable-alpine
 
 COPY nginx.conf /etc/nginx/conf.d/default.conf
-COPY --from=build /site/index.html /site/robots.txt /site/sitemap.xml /usr/share/nginx/html/
+COPY --from=build /site/index.html /site/aviso-privacidad.html /site/robots.txt /site/sitemap.xml /usr/share/nginx/html/
 COPY --from=build /site/paginas/ /usr/share/nginx/html/paginas/
 COPY --from=build /site/componentes/ /usr/share/nginx/html/componentes/
 COPY --from=build /site/secciones/ /usr/share/nginx/html/secciones/
