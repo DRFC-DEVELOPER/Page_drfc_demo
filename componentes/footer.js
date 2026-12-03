@@ -191,7 +191,7 @@
           <span>${anio} © Todos los derechos reservados.</span>
         </div>
         <nav class="copyright-links" aria-label="Privacidad y cookies">
-          <a href="${ruta("aviso-privacidad.html")}">Aviso de Privacidad</a>
+          <a href="${ruta("paginas/aviso-privacidad.html")}">Aviso de Privacidad</a>
           <button class="privacy-preferences-open" type="button">Preferencias de cookies</button>
         </nav>
       </div>

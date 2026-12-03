@@ -1,7 +1,6 @@
 module.exports = {
   content: [
     "./index.html",
-    "./aviso-privacidad.html",
     "./paginas/**/*.html",
     "./secciones/**/*.html",
     "./assets/js/**/*.js",
